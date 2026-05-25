@@ -2,7 +2,7 @@
 
 ## App identity
 
-Set launch icon
+Set launch icon (Done)
 Set splash screen
 
 Create Theme

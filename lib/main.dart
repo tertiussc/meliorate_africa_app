@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:meliorate_africa_app/screens/welcome_screens.dart';
 import 'package:meliorate_africa_app/shared/theme.dart';
 
 void main() {
@@ -18,7 +19,7 @@ class MeliorateAfricaApp extends StatelessWidget {
       // Set default theme (system is based on the phone setting)
       themeMode: ThemeMode.system,
       // Set landing screen
-      home: Placeholder(),
+      home: WelcomeScreen(),
     );
   }
 }
