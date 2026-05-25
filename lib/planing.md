@@ -1,0 +1,23 @@
+# Meliorate Africa App Planning
+
+## App identity
+
+Set launch icon
+Set splash screen
+
+Create Theme
+
+## App building blocks
+
+Screens
+
+- Welcome
+- Tour
+- Signup
+    - Setup riverpod
+    - Setup firebase
+    - Setup cloud_firestore
+    - Push data to firestore
+- Login
+    - Setup Authentication
+- Profile
