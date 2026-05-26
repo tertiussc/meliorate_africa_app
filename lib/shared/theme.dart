@@ -45,4 +45,7 @@ class AppTheme {
       ),
     ),
   );
+
+  // Custom styles
+  static TextStyle meliorateRedHeadline = GoogleFonts.roboto(fontWeight: FontWeight.bold, color: meliorateRed, fontSize: 26);
 }

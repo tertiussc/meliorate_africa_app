@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:meliorate_africa_app/screens/register_screen.dart';
 import 'package:meliorate_africa_app/shared/constants.dart';
 import 'package:meliorate_africa_app/shared/theme.dart';
 
@@ -184,7 +185,14 @@ class WelcomeScreen extends StatelessWidget {
                   child: Text('Tour'),
                 ),
                 ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => RegisterScreen(),
+                      ),
+                    );
+                  },
                   style: ElevatedButton.styleFrom(fixedSize: Size.fromWidth(105)),
                   child: Text('Register'),
                 ),

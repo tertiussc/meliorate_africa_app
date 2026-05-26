@@ -4,15 +4,15 @@
 
 Set launch icon (Done)
 
-Set splash screen
+Set splash screen (Done)
 
-Create Theme
+Create Theme (Done)
 
 ## App building blocks
 
 Screens
 
-- Welcome
+- Welcome (Done)
 - Tour
 - Signup
     - Setup riverpod
