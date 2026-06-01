@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 /*Image Strings*/
 const String appLogo = 'assets/img/logo_sml.png';
 const String appHero = 'assets/img/hero.png';
+const String appProfile = 'assets/img/profile1.png';
+const String appLogin = 'assets/img/login.png';
 
 /*App Colors*/
 const Color meliorateRed = Color.fromARGB(255, 238, 130, 101);

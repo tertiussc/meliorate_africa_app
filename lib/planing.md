@@ -14,11 +14,12 @@ Screens
 
 - Welcome (Done)
 - Tour
-- Signup
+- Signup (screen Done)
     - Setup riverpod
     - Setup firebase
     - Setup cloud_firestore
     - Push data to firestore
 - Login
     - Setup Authentication
-- Profile
+- Tour
+    - include a Profile section

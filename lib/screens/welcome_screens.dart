@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:meliorate_africa_app/screens/login_screen.dart';
 import 'package:meliorate_africa_app/screens/register_screen.dart';
+import 'package:meliorate_africa_app/screens/tour_screen.dart';
 import 'package:meliorate_africa_app/shared/constants.dart';
 import 'package:meliorate_africa_app/shared/theme.dart';
 
@@ -175,12 +177,26 @@ class WelcomeScreen extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => LoginScreen(),
+                      ),
+                    );
+                  },
                   style: ElevatedButton.styleFrom(fixedSize: Size.fromWidth(105)),
                   child: Text('Login'),
                 ),
                 ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => TourScreen(),
+                      ),
+                    );
+                  },
                   style: ElevatedButton.styleFrom(fixedSize: Size.fromWidth(105)),
                   child: Text('Tour'),
                 ),

@@ -20,6 +20,14 @@ class AppTheme {
         foregroundColor: meliorateRed,
       ),
     ),
+
+    // Form Theme
+    inputDecorationTheme: InputDecorationThemeData(
+      focusedBorder: OutlineInputBorder(borderSide: BorderSide(color: meliorateRed)),
+      floatingLabelStyle: TextStyle(color: meliorateRed),
+    ),
+    // More form theming
+    textSelectionTheme: TextSelectionThemeData(cursorColor: meliorateRed),
     // Text Them
     textTheme: TextTheme(
       headlineLarge: GoogleFonts.roboto(fontWeight: FontWeight.bold, fontSize: 24),
@@ -44,6 +52,13 @@ class AppTheme {
         foregroundColor: meliorateRed,
       ),
     ),
+    // Form Theme
+    inputDecorationTheme: InputDecorationThemeData(
+      focusedBorder: OutlineInputBorder(borderSide: BorderSide(color: meliorateRed)),
+      floatingLabelStyle: TextStyle(color: meliorateRed),
+    ),
+    // More form Theme
+    textSelectionTheme: TextSelectionThemeData(cursorColor: meliorateRed),
   );
 
   // Custom styles
