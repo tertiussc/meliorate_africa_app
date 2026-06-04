@@ -1,9 +1,29 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
+import 'package:image_picker/image_picker.dart';
 import 'package:meliorate_africa_app/shared/constants.dart';
 import 'package:meliorate_africa_app/shared/theme.dart';
 
-class RegisterScreen extends StatelessWidget {
+class RegisterScreen extends StatefulWidget {
   const RegisterScreen({super.key});
+
+  @override
+  State<RegisterScreen> createState() => _RegisterScreenState();
+}
+
+class _RegisterScreenState extends State<RegisterScreen> {
+  // Image picker stuff
+  File? _profileImage;
+  // Image picker function
+  Future<void> pickImage() async {
+    final picker = ImagePicker();
+    final pickedFile = await picker.pickImage(source: ImageSource.gallery);
+    if (pickedFile != null) {
+      _profileImage = File(pickedFile.path);
+      setState(() {});
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -38,6 +58,32 @@ class RegisterScreen extends StatelessWidget {
                 Form(
                   child: Column(
                     children: [
+                      GestureDetector(
+                        behavior: HitTestBehavior.opaque,
+                        onTap: () {
+                          pickImage();
+                          Feedback.forTap(context);
+                        },
+                        child: Container(
+                          height: 100,
+                          width: 100,
+                          decoration: BoxDecoration(
+                            border: BoxBorder.all(color: Colors.grey),
+                            borderRadius: BorderRadius.circular(5),
+                            color: Colors.grey[200],
+                          ),
+                          child: _profileImage == null
+                              ? Transform.scale(
+                                  scale: 2,
+                                  child: Icon(
+                                    Icons.camera_alt_outlined,
+                                    color: Colors.grey,
+                                  ),
+                                )
+                              : Image.file(_profileImage!),
+                        ),
+                      ),
+                      SizedBox(height: 10),
                       TextFormField(
                         decoration: InputDecoration(
                           label: Text('Preferred name'),
